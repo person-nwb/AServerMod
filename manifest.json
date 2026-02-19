@@ -1,0 +1,10 @@
+{
+  "Name": "AServerMod",
+  "Author": "person-nwb",
+  "Version": "0.1.0",
+  "Description": "Headless Server",
+  "UniqueID": "person_nwb.a_server_mod",
+  "EntryDll": "AServerMod.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
